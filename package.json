@@ -17,7 +17,7 @@
     "yarn": "^1.19.1"
   },
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
     "serve": "gatsby serve",
     "lint:ts": "eslint 'src/**/*.ts{,x}'",
